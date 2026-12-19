@@ -51,7 +51,7 @@ strategy:    Ship. Learn in public. Document everything.
 
 ### 🕯️ CAREER CANDLESTICK CHART — 4Y Performance
 
-<img src="./candlestick-chart.svg" width="100%" alt="animated candlestick chart of career growth"/>
+<img src="./candlestick-chart.png" width="100%" alt="animated candlestick chart of career growth"/>
 
 <sub>Green candles = shipped a project or leveled up · Blue line = trajectory · 🔵 blinking dot = current position (still open)</sub>
 

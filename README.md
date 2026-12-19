@@ -71,7 +71,7 @@ strategy:    Ship. Learn in public. Document everything.
 
 **🔴🟢 AML SENTINEL AI** `IN PROGRESS`
 > Enterprise anti-money-laundering platform — graph-based transaction intelligence.
-> `Spring Boot` `FastAPI` `React 19` `Neo4j` `Kafka` `Docker`
+> `Spring Boot` `FastAPI` `Angular` `Neo4j` `Kafka` `Docker`
 
 **📜 TRADEPILOT** `SHIPPED`
 > AI-powered Letter of Credit processing engine — 7-service microarchitecture.
@@ -86,7 +86,7 @@ strategy:    Ship. Learn in public. Document everything.
 
 **📊 THE SERIES** `ONGOING`
 > *10 Weeks × 10 AI + Banking System Concepts* — building in public, one system a week.
-> `LinkedIn` `Medium` `avbalajee.vercel.app`
+> `LinkedIn` 
 
 </td>
 </tr>

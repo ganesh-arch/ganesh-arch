@@ -1,169 +1,154 @@
 <div align="center">
 
-# 💹 GANESH REDDY
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=GANESH%20REDDY&fontSize=55&fontColor=00FF9C&fontAlignY=38&animation=fadeIn&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%C2%B7%20Microservices%20%C2%B7%20FinTech%20Systems&descAlignY=58&descSize=18&descAlign=50" width="100%"/>
 
-### `JAVA • SPRING BOOT • MICROSERVICES • FINTECH`
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2200&pause=900&color=00FF9C&center=true&vCenter=true&width=800&lines=%3E+STATUS+OPEN+%7C+SESSION%3A+BACKEND-ENGINEERING;%3E+TICKER%3A+%24JAVA+%2B12.4%25+%7C+%24SPRINGBOOT+%2B9.1%25;%3E+LOADING+PORTFOLIO...+3+YOE+%7C+CORE+BANKING+%2F+TRADE+FINANCE;%3E+STRATEGY%3A+CLEAN+CODE+%2B+SCALABLE+SYSTEMS+%3D+COMPOUND+GROWTH" alt="Typing SVG" />
 
-**Java Backend Developer @ TCS · Corporate Banking & Payments**
+<br><br>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-GitHub-00e6b8?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ganesh-arch)
-![Profile views](https://komarev.com/ghpvc/?username=ganesh-arch&label=PROFILE%20VIEWS&color=00d9a6&style=for-the-badge)
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00F5B8&center=true&vCenter=true&width=730&lines=Java+Backend+Developer;Spring+Boot+%7C+REST+APIs+%7C+Microservices;Corporate+Banking+%7C+Payments;Building+Reliable+Backend+Systems)
+<img src="./ticker-tape.svg" width="100%" alt="live skills ticker tape"/>
 
 </div>
 
----
+<br>
 
-### 🟢 LIVE TECH TICKER
+<table width="100%">
+<tr>
+<td width="65%" valign="top">
 
-<div align="center">
-
-![Java](https://img.shields.io/badge/JAVA-●%20CORE-00e6b8?style=for-the-badge&labelColor=101928)
-![Spring Boot](https://img.shields.io/badge/SPRING%20BOOT-●%20API-43e6a2?style=for-the-badge&labelColor=101928)
-![Kafka](https://img.shields.io/badge/KAFKA-●%20EVENTS-31c9ff?style=for-the-badge&labelColor=101928)
-![Redis](https://img.shields.io/badge/REDIS-●%20CACHE-ff6987?style=for-the-badge&labelColor=101928)
-![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-●%20DATA-a890ff?style=for-the-badge&labelColor=101928)
-
-</div>
-
-<details open>
-<summary><b>🖥️ TERMINAL — whoami</b></summary>
+### 📟 TERMINAL — `whoami`
 
 ```yaml
-$ whoami
-name:       Ganesh Reddy
-handle:     ganesh-arch
-role:       Java Backend Developer
-company:    Tata Consultancy Services (TCS)
-experience: 3.4+ years
-domain:     Digital Corporate Banking & Payments
-focus:      Java • Spring Boot • Microservices • System Design
-mission:    Build reliable, maintainable backend systems
+name:        GaneshReddy
+role:        Java Backend Engineer @ TCS BaNCS
+desk:        Core Banking · Trade Finance · Payments
+experience:  4 YOE (and compounding)
+status:      🟢 OPEN TO OPPORTUNITIES
+strategy:    Ship. Learn in public. Document everything.
 ```
 
-</details>
+</td>
+<td width="35%" valign="top">
 
-### 📈 TODAY'S WATCHLIST · Technical Focus
+### 📈 TODAY'S WATCHLIST
 
-| Symbol | Technology | Focus |
-|:---:|:---|:---:|
-| ☕ `JAVA` | Java 17 | 🟢 Core |
-| 🍃 `SPBT` | Spring Boot & REST APIs | 🟢 Core |
-| 📨 `KFKA` | Apache Kafka | 🔵 Event-driven systems |
-| ⚡ `RDIS` | Redis | 🔵 Idempotency & caching |
-| 🐘 `PSQL` | PostgreSQL | 🟢 Persistence |
-| 🔗 `MSVC` | Microservices | 🟣 Learning & building |
+| Symbol | Asset | Chg |
+|:------:|:------|:---:|
+| `JAVA` | Core Language | 🟢 +12% |
+| `SPBT` | Spring Boot | 🟢 +9% |
+| `KFKA` | Kafka | 🟢 +7% |
+| `RDIS` | Redis | 🟢 +5% |
+| `SQL`  | PostgreSQL | 🟢 +6% |
+| `SYS`  | System Design | 🟡 +3% |
 
-> **Market note:** These labels represent my technical focus, not real financial prices or performance metrics.
-
----
-
-## 💳 POSITION SUMMARY — Featured Projects
-
-### 🟢 Payment Gateway Engine
-
-![Java 17](https://img.shields.io/badge/Java-17-E76F00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Zipkin](https://img.shields.io/badge/Zipkin-Tracing-8956FF?style=flat-square)
-
-Payment processing backend developed with **Java 17 and Spring Boot**.
-
-- REST APIs for payment operations
-- Redis-backed idempotency to prevent duplicate processing
-- PostgreSQL persistence for payment transactions
-- Kafka-based payment events
-- Zipkin distributed tracing
-
-**Repository:** Add the link here after publishing the project.
-
-### 🔵 [Safe-Trade](https://github.com/ganesh-arch/Safe-Trade)
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-8B5CF6?style=flat-square)
-![Web App](https://img.shields.io/badge/Web%20App-00BFA6?style=flat-square)
-
-A stock-investment web application integrated with machine-learning algorithms.
-
-[![Explore Repository](https://img.shields.io/badge/EXPLORE%20REPOSITORY-181717?style=for-the-badge&logo=github)](https://github.com/ganesh-arch/Safe-Trade)
+</td>
+</tr>
+</table>
 
 ---
-
-## 🏦 DOMAIN EXPERIENCE · Corporate Banking
-
-| Area | Work Focus |
-|:---|:---|
-| 👤 Corporate User Administration | User creation, updates and access management |
-| 🔐 Entitlements | Account access and permissions |
-| 💸 Transaction Limits | User and payment limits |
-| ✅ Authorization Matrix | Approval paths, stages, levels and amount ranges |
-| ⚙️ Corporate Parameters | Payment types, charge accounts and OTP limits |
-
----
-
-## 🧰 INSTRUMENTS TRADED · Tech Stack
 
 <div align="center">
 
-**Backend**
+### 🕯️ CAREER CANDLESTICK CHART — 4Y Performance
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
+<img src="./candlestick-chart.svg" width="100%" alt="animated candlestick chart of career growth"/>
 
-**Data & Messaging**
-
-![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
-**Tools & Observability**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Zipkin](https://img.shields.io/badge/Zipkin-Distributed_Tracing-7253A6?style=for-the-badge)
+<sub>Green candles = shipped a project or leveled up · Blue line = trajectory · 🔵 blinking dot = current position (still open)</sub>
 
 </div>
 
 ---
 
-## 📊 GITHUB MARKET DASHBOARD
-
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ganesh-arch&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5B8&icon_color=8B5CF6&text_color=C9D1D9)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh-arch&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5B8&text_color=C9D1D9)
+### 💹 POSITION SUMMARY — What I'm Building
 
 </div>
 
-> GitHub metrics are loaded dynamically from a third-party service and may occasionally be unavailable.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
----
+**🔴🟢 AML SENTINEL AI** `IN PROGRESS`
+> Enterprise anti-money-laundering platform — graph-based transaction intelligence.
+> `Spring Boot` `FastAPI` `React 19` `Neo4j` `Kafka` `Docker`
 
-## 🎯 CURRENT WATCHLIST · Learning Roadmap
+**📜 TRADEPILOT** `SHIPPED`
+> AI-powered Letter of Credit processing engine — 7-service microarchitecture.
+> `Java 21` `Spring Boot` `Kafka` `GPT-4` `Docker Compose`
 
-- ☕ Advanced Java and collections
-- 🍃 Spring and Spring Boot internals
-- 🧩 Microservice design patterns
-- 📨 Kafka messaging patterns
-- 🏗️ Backend system design
+</td>
+<td width="50%" valign="top">
 
----
+**🧬 CUSTOMER FINANCIAL TWIN** `SHIPPED`
+> Digital twin for financial behavior — Monte Carlo simulation + credit scoring.
+> `Spring Boot` `Flask/ML` `React TS` `Docker`
 
-## 🔗 EXECUTE ORDER — Connect
+**📊 THE SERIES** `ONGOING`
+> *10 Weeks × 10 AI + Banking System Concepts* — building in public, one system a week.
+> `LinkedIn` `Medium` `avbalajee.vercel.app`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00FF9C,100:0F2027&height=3&width=1000" width="100%"/>
+</div>
+
+<br>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ganesh--arch-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ganesh-arch)
+### 📡 LIVE MARKET DATA
 
-### 💬 “Build reliable systems. Write clean code. Keep learning.”
+<img src="https://github-readme-stats.vercel.app/api?username=ganesh-arch&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9&ring_color=00FF9C&include_all_commits=true&count_private=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ganesh-arch&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" height="165"/>
 
-🟢 **Thanks for visiting my developer terminal!**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AVBalajee&theme=react-dark&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&hide_border=true&area=true&title=PRICE%20CHART%20—%20CONTRIBUTION%20ACTIVITY" width="95%"/>
 
 </div>
+
+<br>
+
+<div align="center">
+
+### 🧰 INSTRUMENTS TRADED (Tech Stack)
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,postgres,mysql,redis,kafka,docker,git,github,react,python,javascript,html,css,c,cpp&theme=dark" />
+
+</div>
+
+<br>
+
+<div align="center">
+
+### 🔗 EXECUTE ORDER — Connect
+
+<a href="https://www.linkedin.com/in/balajeevg-techclog/"><img src="https://img.shields.io/badge/LinkedIn-BUY-00FF9C?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=0D1117"/></a>
+<a href="mailto:edulaganeshreddy123@gmail.com"><img src="https://img.shields.io/badge/Gmail-CONTACT-00FF9C?style=for-the-badge&logo=gmail&logoColor=black&labelColor=0D1117"/></a>
+<a href="https://github.com/ganesh-arch"><img src="https://img.shields.io/badge/GitHub-FOLLOW-00FF9C?style=for-the-badge&logo=github&logoColor=black&labelColor=0D1117"/></a>
+
+</div>
+
+<br>
+
+<div align="center">
+
+> `"Markets fluctuate. Clean architecture doesn't."`
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+
+<sub>🟢 STATUS: OPEN — Thanks for stopping by the terminal. Let's build something that compounds.</sub>
+
+</div>
+
+<!--
+SETUP NOTE (delete this comment once done, GitHub won't render it anyway):
+This README uses two custom-built animated SVGs that live in an /assets folder next to it:
+  assets/candlestick-chart.svg  -> the animated candlestick chart
+  assets/ticker-tape.svg        -> the scrolling skills ticker
+Commit both files at that relative path in your profile repo (github.com/AVBalajee/AVBalajee)
+so the <img src="./assets/..."> references resolve. Both are pure SVG + SMIL animation,
+no JS, no external chart service, so they load instantly and never go down.
+-->

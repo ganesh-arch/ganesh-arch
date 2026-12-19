@@ -105,7 +105,7 @@ strategy:    Ship. Learn in public. Document everything.
 <img src="https://github-readme-stats.vercel.app/api?username=ganesh-arch&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00FF9C&icon_color=00FF9C&text_color=C9D1D9&ring_color=00FF9C&include_all_commits=true&count_private=true" height="165"/>
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ganesh-arch&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ganesh-arch&theme=react-dark&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&hide_border=true&area=true&title=PRICE%20CHART%20-%20CONTRIBUTION%20ACTIVITY" width="95%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ganesh-arch&theme=react-dark&bg_color=0D1117&color=00FF9C&line=00FF9C&point=FFFFFF&hide_border=true&area=true&title=PRICE%20CHART%20-%20CONTRIBUTION%20ACTIVITY" width="95%"/>
 
 </div>
 
